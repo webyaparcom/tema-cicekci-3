@@ -381,7 +381,7 @@
       "name": "Değer Ray — görselli kaydırmalı kartlar",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -655,7 +655,7 @@
       "local": "body",
       "desing": {
         "img": "cicekci-3-buket-lale.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "yuzen-gorsel",
         "name": {
           "tr": "Sarı Papatya Çiçekçilik",
@@ -1755,7 +1755,7 @@
       "name": "Sayfa İçindekiler — numaralı dikey menü çizgisi",
       "desing": {
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "stil": "ikon-ustte-yuvarlak",
         "height": "200",
         "opacity": "0.5",
@@ -2733,7 +2733,11 @@
       "desing": {
         "max": "1200px",
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "text": "var(--mx-site-text, #111318)",
+        "text": {
+          "tr": "Çiçekler çabuk bozulan mallardır; 6502 sayılı Kanun md. 15/c uyarınca bu ürünlerde cayma hakkı kullanılamaz. Hasarlı ya da yanlış teslimde aynı gün bildirimle yenileme yapılır.",
+          "en": "Flowers are perishable goods; under Law No. 6502 art. 15/c the right of withdrawal cannot be exercised for them. For damaged or wrong deliveries, report the same day and we will replace the order.",
+          "ar": "الزهور سلع سريعة التلف؛ وبموجب المادة 15/ج من القانون التركي رقم 6502 لا يمكن ممارسة حق العدول عنها. وفي حال التسليم التالف أو الخاطئ يُبلَّغ في اليوم نفسه ويُستبدل الطلب."
+        },
         "btn1Url": "siparis-talebi",
         "btn2Url": "teslimat-iade",
         "number": "903420000000",
@@ -3029,7 +3033,87 @@
         "seritBg": "var(--mx-site-primary, #b45309)",
         "seritText": "var(--mx-site-primary-contrast, #ffffff)",
         "bgcolor": "var(--mx-site-bg, #fbfaf7)",
-        "color": "var(--mx-site-text, #1d1b18)"
+        "color": "var(--mx-site-text, #1d1b18)",
+        "stil": "koyu",
+        "about": {
+          "tr": "Sarı Papatya Çiçekçilik: renkli buketler, aranjmanlar, düğün ve organizasyon çiçekleri; aynı gün teslimat talebi. (Demo site)",
+          "en": "Sari Papatya Florist: colourful bouquets, arrangements, wedding and event flowers; same-day delivery requests. (Demo site)",
+          "ar": "ساري باباتيا للزهور: باقات ملونة وتنسيقات وزهور الأعراس والفعاليات مع طلب التسليم في اليوم نفسه. (موقع تجريبي)"
+        },
+        "address": {
+          "tr": "Çiçek Sk. No: 5, Şahinbey, Gaziantep (kurgusal adres)",
+          "en": "5 Cicek Street, Sahinbey, Gaziantep (fictional address)",
+          "ar": "شارع الزهور رقم 5، شاهين بي، غازي عنتاب (عنوان افتراضي)"
+        },
+        "phone": "+90 342 000 00 00",
+        "email": "siparis@saripapatya.example",
+        "nlEmail": "siparis@saripapatya.example",
+        "legal": [
+          {
+            "text": {
+              "tr": "Gizlilik",
+              "en": "Privacy",
+              "ar": "الخصوصية"
+            },
+            "href": "gizlilikpolitikasi"
+          },
+          {
+            "text": {
+              "tr": "Kişisel veriler",
+              "en": "Personal data",
+              "ar": "البيانات الشخصية"
+            },
+            "href": "kisiselveriler"
+          }
+        ],
+        "services": [
+          {
+            "name": {
+              "tr": "Pembe gül buketi",
+              "en": "Pink rose bouquet",
+              "ar": "باقة ورد وردي"
+            },
+            "href": "cicekler"
+          },
+          {
+            "name": {
+              "tr": "Lale demeti",
+              "en": "Tulip bunch",
+              "ar": "حزمة توليب"
+            },
+            "href": "cicekler"
+          },
+          {
+            "name": {
+              "tr": "Kır çiçeği buketi",
+              "en": "Wildflower bouquet",
+              "ar": "باقة زهور برية"
+            },
+            "href": "cicekler"
+          },
+          {
+            "name": {
+              "tr": "Beyaz zambak aranjman",
+              "en": "White lily arrangement",
+              "ar": "تنسيق زنبق أبيض"
+            },
+            "href": "cicekler"
+          }
+        ],
+        "hours": [
+          {
+            "days": {
+              "tr": "Çalışma saatleri",
+              "en": "Working hours",
+              "ar": "ساعات العمل"
+            },
+            "time": {
+              "tr": "Her gün 08:00 – 21:00 · Aynı gün teslimat için 15:00’e kadar sipariş",
+              "en": "Daily 08:00 – 21:00 · Order by 15:00 for same-day delivery",
+              "ar": "يوميًا 08:00 – 21:00 · اطلب قبل 15:00 للتسليم في اليوم نفسه"
+            }
+          }
+        ]
       },
       "data": [],
       "id": "gz2ylu",
